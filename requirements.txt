@@ -1,2 +1,2 @@
-Markdown==3.2.1
+Markdown==3.8.1
 openpyxl==3.0.3
